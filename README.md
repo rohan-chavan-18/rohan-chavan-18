@@ -63,9 +63,10 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rohan-chavan-18&theme=tokyonight&no-frame=true&row=1&column=6" />
+[![GitHub Trophies](https://gitshine.com/trophy?username=rohan-chavan-18&theme=tokyonight&no-frame=true&no-bg=true&column=6)](https://github.com/rohan-chavan-18)
 
 </div>
+
 
 ---
 
